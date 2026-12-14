@@ -50,19 +50,6 @@ Customer preference leaned toward specific fat-content categories.
 
 Sales performance varied across outlet location tiers.
 
-📈 Dashboard Features
-
-✅ Interactive filtering
-
-✅ Category-wise sales analysis
-
-✅ Outlet performance comparison
-
-✅ Fat content analysis
-
-✅ Location-based insights
-
-✅ Executive KPI summary cards
 
 🚀 Project Outcome
 
